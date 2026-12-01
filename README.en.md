@@ -1,6 +1,6 @@
 # Viral clone with your face â€” Hypit + Claude Code + fal
 
-[![Viral clone with your face](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Viral clone with your face](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
@@ -14,9 +14,9 @@ fal account with a few dollars of credit, a clip of your own and two photos of y
 
 ## ðŸ“– User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
 
-Kit explainer video: **https://linnoff88-dev.github.io/
+Kit explainer video: **https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
 
 ## Who it's for
 
@@ -82,8 +82,8 @@ Who does it: ðŸ§  you in Claude Code Â· âš™ï¸ Hypit/script Â· ð
 
 | Piece | Where | Who does it |
 |---|---|---|
-| Guide (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` â†’ https://linnoff88-dev.github.io/ | ðŸ§  (ARCKHÉ session) â†’ âš™ï¸ GitHub Pages via Actions |
-| Explainer video | final file outside the repo; published as release `video-v1.0.0` (MP4 + SRT) and player in `videos/` â†’ https://linnoff88-dev.github.io/ | âš™ï¸ `python3 scripts/publica.py` |
+| Guide (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` â†’ https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/ | ðŸ§  (ARCKHÉ session) â†’ âš™ï¸ GitHub Pages via Actions |
+| Explainer video | final file outside the repo; published as release `video-v1.0.0` (MP4 + SRT) and player in `videos/` â†’ https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/ | âš™ï¸ `python3 scripts/publica.py` |
 
 ## Kit structure
 

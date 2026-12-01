@@ -1,36 +1,37 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clona un video viral con tu rostro ê¢â¬â Hypit en Claude Code, modelos en fal</title>
 <meta name="description" content="Kit de ARCKHê en espaêÂ±ol para rehacer un clip corto con tu propio rostro usando Hypit dentro de Claude Code, con los modelos corriendo en fal: mensajes listos, plantillas de archivo, checklists y precios.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     --bad:#F0918A; --tint:rgba(250,204,21,.12);
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --bad:#A83426; --tint:#FEF9C3;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bad:#A83426; --tint:#6C67BD;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
-  body.light .step .b{background:#FACC15}
-  body.light a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
+  body.light .step .b{background:#6C67BD}
+  body.light a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   body.light nav a,body.light .btn,body.light .lang a{text-decoration:none}
   body.light nav .brand{color:var(--txt)}
   *{box-sizing:border-box}
@@ -59,7 +60,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   body.light .btn.ghost{background:transparent}
   @media(max-width:900px){nav .links a.sec{display:none}}
@@ -94,7 +95,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:30px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .step .who{font-family:Sora;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-left:.5em;font-weight:600}
@@ -128,7 +129,7 @@
     <a class="sec" href="#etica">êâ°tica</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/clone-viral-hypit" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-clone-viral-hypit" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -141,10 +142,10 @@
       <p class="lead">Un clip tuyo y dos fotos se convierten en el mismo video contigo, en otro idioma o con otros personajes. Claude te muestra el plan y el precio antes de gastar.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guêÂ­a</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/clone-viral-hypit" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-clone-viral-hypit" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner: Clona un video viral con tu rostro ê¢â¬â Hypit en Claude Code, modelos en fal" width="1400" height="788"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Clona un video viral con tu rostro ê¢â¬â Hypit en Claude Code, modelos en fal" width="1400" height="788"></figure>
   </div>
 </header>
 
@@ -157,7 +158,7 @@
   <span class="chip">QuêÂ© es</span>
   <h2>Tres piezas, un kit en espaêÂ±ol</h2>
   <p class="sub">Hypit planifica y monta el video en tu computadora. fal ejecuta los modelos de imagen y de video. Claude Code conversa contigo y escribe los archivos. Este kit reêÂºne lo que necesitas decirle.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Banner con las partes del kit: instalaciêÂ³n, 4 mensajes, plantillas, checklists, precios y prueba de anuncio" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner con las partes del kit: instalaciêÂ³n, 4 mensajes, plantillas, checklists, precios y prueba de anuncio" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>ê°Å¸Â§Â  TêÂº lo pides en texto</h3><p>Cuatro mensajes listos, en espaêÂ±ol, para pegar en Claude Code. NingêÂºn comando que escribir.</p></div>
     <div class="card"><h3>ê°Å¸âÂµ Precio antes de gastar</h3><p>Todo mensaje termina con "MuêÂ©strame el plan y el precio y no construyas nada." Claude presupuesta y se detiene.</p></div>
@@ -205,7 +206,7 @@
 <section id="guia"><div class="wrap">
   <span class="chip">GuêÂ­a de uso êÂ· paso a paso</span>
   <h2>Del clip a las versiones</h2>
-  <p class="sub">Pega cada mensaje en Claude Code, en la carpeta del proyecto. Las versiones completas, con explicaciêÂ³n, estêÂ¡n en <a href="https://github.com/linnoff88-dev/clone-viral-hypit/tree/main/kit" target="_blank" rel="noopener">kit/ (en portuguêÂ©s)</a>.</p>
+  <p class="sub">Pega cada mensaje en Claude Code, en la carpeta del proyecto. Las versiones completas, con explicaciêÂ³n, estêÂ¡n en <a href="https://github.com/linnoff88-dev/arckhe-clone-viral-hypit/tree/main/kit" target="_blank" rel="noopener">kit/ (en portuguêÂ©s)</a>.</p>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Organiza la carpeta <span class="who">ê°Å¸Â§Â  têÂº</span></h3>
@@ -334,7 +335,7 @@
   <div class="wrap">
     <div class="pill">Hypit</div><div class="pill">Claude Code</div><div class="pill">fal</div>
     <p style="margin-top:18px">clone-viral-hypit êÂ· kit abierto y gratuito êÂ·
-      <a href="https://github.com/linnoff88-dev/clone-viral-hypit">linnoff88-dev/clone-viral-hypit</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-clone-viral-hypit">linnoff88-dev/clone-viral-hypit</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>

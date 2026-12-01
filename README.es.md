@@ -1,6 +1,6 @@
 # Clone viral con tu rostro ê¢â¬â Hypit + Claude Code + fal
 
-[![Clone viral con tu rostro](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Clone viral con tu rostro](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -14,9 +14,9 @@ Claude Code, una cuenta en fal con algunos dêÂ³lares de crêÂ©dito, un 
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
 
-Video explicativo del kit: **https://linnoff88-dev.github.io/
+Video explicativo del kit: **https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
 
 ## Para quiêÂ©n es
 
@@ -82,8 +82,8 @@ QuiêÂ©n lo hace: ê°Å¸Â§Â  têÂº en Claude Code êÂ· ê¢Å�
 
 | Pieza | DêÂ³nde | QuiêÂ©n lo hace |
 |---|---|---|
-| GuêÂ­a (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` ê¢â â https://linnoff88-dev.github.io/ | ê°Å¸Â§Â  (sesiêÂ³n ARCKHê) ê¢â â ê¢Å¡â¢ê¯Â¸Â GitHub Pages vêÂ­a Actions |
-| Video explicativo | archivo final fuera del repo; publicado como release `video-v1.0.0` (MP4 + SRT) y reproductor en `videos/` ê¢â â https://linnoff88-dev.github.io/ | ê¢Å¡â¢ê¯Â¸Â `python3 scripts/publica.py` |
+| GuêÂ­a (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` ê¢â â https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/ | ê°Å¸Â§Â  (sesiêÂ³n ARCKHê) ê¢â â ê¢Å¡â¢ê¯Â¸Â GitHub Pages vêÂ­a Actions |
+| Video explicativo | archivo final fuera del repo; publicado como release `video-v1.0.0` (MP4 + SRT) y reproductor en `videos/` ê¢â â https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/ | ê¢Å¡â¢ê¯Â¸Â `python3 scripts/publica.py` |
 
 ## Estructura del kit
 
