@@ -1,6 +1,6 @@
 # Clone viral com o seu rosto — Hypit + Claude Code + fal
 
-[![Clone viral com o seu rosto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/guia/)
+[![Clone viral com o seu rosto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -128,4 +128,4 @@ provedores de modelo continuam valendo. Leia a licença completa em https://gith
 
 ---
 
-Conteúdo aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-clone-viral-hypit)**.
+Conteúdo aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/guia/index.html)**.
