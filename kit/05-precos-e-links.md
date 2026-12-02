@@ -1,7 +1,7 @@
 # PreêÂ§os e links
 
 > **PreêÂ§os de tabela lidos em 21/10/2026. Eles mudam.** Abra as pêÂ¡ginas antes de gastar. Os valores do kit sêÂ£o
-> aproximados e calculados a partir dessas tabelas; o ARCKHê nêÂ£o mediu esses custos rodando o pipeline.
+> aproximados e calculados a partir dessas tabelas; o ARCKHÉ nêÂ£o mediu esses custos rodando o pipeline.
 
 ## Tabela
 

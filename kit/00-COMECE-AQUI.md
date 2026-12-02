@@ -1,6 +1,6 @@
 # Comece aqui ê¢â¬â Clone viral com o seu rosto (Hypit + Claude Code + fal)
 
-Kit do ARCKHê, em portuguêÂªs, para refazer um clipe curto **com o seu prêÂ³prio rosto**, fazer a versêÂ£o em
+Kit do ARCKHÉ, em portuguêÂªs, para refazer um clipe curto **com o seu prêÂ³prio rosto**, fazer a versêÂ£o em
 outra lêÂ­ngua ou trocar a pessoa por personagens fictêÂ­cios ê¢â¬â tudo pedindo em texto para o Claude Code.
 
 - **Hypit** êÂ© a ferramenta aberta que planeja e monta o vêÂ­deo no seu computador: https://github.com/hypit-ai/hypit

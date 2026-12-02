@@ -6,7 +6,7 @@
 
 ## QuêÂ© es
 
-Este es un kit gratuito de ARCKHê, en portuguêÂ©s, con mensajes listos para pegar en Claude Code, plantillas de archivo,
+Este es un kit gratuito de ARCKHÉ, en portuguêÂ©s, con mensajes listos para pegar en Claude Code, plantillas de archivo,
 checklists y una tabla de precios. EnseêÂ±a a usar Hypit, una herramienta abierta de video, para rehacer un clip
 corto con tu propio rostro, hacer la versiêÂ³n en otro idioma o reemplazar a la persona por personajes ficticios. Sirve
 para quien trabaja en marketing o crea contenido y quiere probar varias versiones de un anuncio sin volver a grabar. Necesitas
@@ -82,7 +82,7 @@ QuiêÂ©n lo hace: ê°Å¸Â§Â  têÂº en Claude Code êÂ· ê¢Å�
 
 | Pieza | DêÂ³nde | QuiêÂ©n lo hace |
 |---|---|---|
-| GuêÂ­a (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` ê¢â â https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/ | ê°Å¸Â§Â  (sesiêÂ³n ARCKHê) ê¢â â ê¢Å¡â¢ê¯Â¸Â GitHub Pages vêÂ­a Actions |
+| GuêÂ­a (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` ê¢â â https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/ | ê°Å¸Â§Â  (sesiêÂ³n ARCKHÉ) ê¢â â ê¢Å¡â¢ê¯Â¸Â GitHub Pages vêÂ­a Actions |
 | Video explicativo | archivo final fuera del repo; publicado como release `video-v1.0.0` (MP4 + SRT) y reproductor en `videos/` ê¢â â https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/ | ê¢Å¡â¢ê¯Â¸Â `python3 scripts/publica.py` |
 
 ## Estructura del kit
@@ -124,8 +124,8 @@ proveedores de modelos siguen vigentes. Lee la licencia completa en https://gith
 
 ## Licencia de este kit
 
-[MIT](LICENSE) ê¢â¬â vale solo para el texto, las plantillas de archivo y los scripts de ARCKHê.
+[MIT](LICENSE) ê¢â¬â vale solo para el texto, las plantillas de archivo y los scripts de ARCKHÉ.
 
 ---
 
-Contenido abierto y gratuito de **[ARCKHê AI](https://ARCKHê AI)**.
+Contenido abierto y gratuito de **[ARCKHÉ AI](https://ARCKHÉ AI)**.
