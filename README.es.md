@@ -128,4 +128,4 @@ proveedores de modelos siguen vigentes. Lee la licencia completa en https://gith
 
 ---
 
-Contenido abierto y gratuito de **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+Contenido abierto y gratuito de **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.

@@ -128,4 +128,4 @@ of the model providers still apply. Read the full license at https://github.com/
 
 ---
 
-Open and free content from **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+Open and free content from **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.
