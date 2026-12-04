@@ -1,19 +1,19 @@
-# CLAUDE.md ê¢â¬â clone-viral-hypit
+# CLAUDE.md — clone-viral-hypit
 
-Kit do ARCKHÉ (documentaêÂ§êÂ£o, sem cêÂ³digo do Hypit) para refazer um clipe curto com o prêÂ³prio rosto usando o Hypit
+Kit do ARCKHÉ (documentação, sem código do Hypit) para refazer um clipe curto com o próprio rosto usando o Hypit
 dentro do Claude Code, com os modelos rodando no fal.
 
 ## Regras do repo
 
 - **Autor de todo commit:** `linnoff88-dev <linnoff88-dev@gmail.com>` (author e committer). Conferir `git config user.email` antes de commitar.
-- **Push:** remoto SSH `git@github.com:linnoff88-dev/clone-viral-hypit.git` (o token HTTPS da conta linnoff88-dev nêÂ£o tem escopo `workflow`).
-- **NêÂ£o incluir cêÂ³digo do Hypit** no repo: a licenêÂ§a dele nêÂ£o permite empacotar. SêÂ³ link para https://github.com/hypit-ai/hypit.
-- **Sem fonte de terceiros:** nada de link para vêÂ­deo, curso ou autor de onde a ideia veio. O kit êÂ© do ARCKHÉ.
-- **NêÂ£o afirmar que o ARCKHÉ rodou o pipeline.** Custos sêÂ£o aproximados, pelos preêÂ§os de tabela lidos em 21/10/2026.
-- **êâ°tica:** sêÂ³ o prêÂ³prio rosto ou rosto com permissêÂ£o; sêÂ³ clipes prêÂ³prios ou com direito de refazer. Nada de pessoa real famosa nos exemplos.
-- **PT êÂ© a fonte.** EN/ES (README e guia) sêÂ³ pelo tradutor central `ARCKHÉ-traduz`.
-- Antes do push: `grep -riE "youtube\.com/watch|sk[o]ol|an[d]y|ai vi[d]eo lab|no[c]ode|refer[eêÂª]ncia da aula" --exclude-dir=.git .` tem que voltar vazio.
-- Mudou o fluxo? Atualizar a seêÂ§êÂ£o "O processo, do inêÂ­cio ao fim" do README no mesmo commit.
+- **Push:** remoto SSH `git@github.com:linnoff88-dev/clone-viral-hypit.git` (o token HTTPS da conta linnoff88-dev não tem escopo `workflow`).
+- **Não incluir código do Hypit** no repo: a licença dele não permite empacotar. Só link para https://github.com/hypit-ai/hypit.
+- **Sem fonte de terceiros:** nada de link para vídeo, curso ou autor de onde a ideia veio. O kit é do ARCKHÉ.
+- **Não afirmar que o ARCKHÉ rodou o pipeline.** Custos são aproximados, pelos preços de tabela lidos em 21/10/2026.
+- **Ética:** só o próprio rosto ou rosto com permissão; só clipes próprios ou com direito de refazer. Nada de pessoa real famosa nos exemplos.
+- **PT é a fonte.** EN/ES (README e guia) só pelo tradutor central `ARCKHÉ-traduz`.
+- Antes do push: `grep -riE "youtube\.com/watch|sk[o]ol|an[d]y|ai vi[d]eo lab|no[c]ode|refer[eê]ncia da aula" --exclude-dir=.git .` tem que voltar vazio.
+- Mudou o fluxo? Atualizar a seção "O processo, do início ao fim" do README no mesmo commit.
 
 ## Self-learning
 
@@ -21,4 +21,4 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 
 ## Lessons
 
-As liêÂ§êÂµes ficam em [LESSONS.md](LESSONS.md). Ler antes de mexer no kit ou no guia.
+As lições ficam em [LESSONS.md](LESSONS.md). Ler antes de mexer no kit ou no guia.

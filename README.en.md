@@ -1,6 +1,6 @@
 # Viral clone with your face â€” Hypit + Claude Code + fal
 
-[![Viral clone with your face](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
+[![Viral clone with your face](https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/guia/)](https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
