@@ -1,6 +1,6 @@
 # Clone viral con tu rostro — Hypit + Claude Code + fal
 
-[![Clone viral con tu rostro](guia/assets/banner-es.jpg)](https://inematds.github.io/clone-viral-hypit/guia/es/)
+[![Clone viral con tu rostro](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,9 +14,9 @@ Claude Code, una cuenta en fal con algunos dólares de crédito, un clip tuyo y 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/clone-viral-hypit/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/guia/es/**
 
-Video explicativo del kit: **https://inematds.github.io/clone-viral-hypit/videos/**
+Video explicativo del kit: **https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/videos/**
 
 ## Para quién es
 
@@ -82,8 +82,8 @@ Quién lo hace: 🧠 tú en Claude Code · ⚙️ Hypit/script · 🤖 modelos e
 
 | Pieza | Dónde | Quién lo hace |
 |---|---|---|
-| Guía (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` → https://inematds.github.io/clone-viral-hypit/guia/es/ | 🧠 (sesión ARCKHÉ AI) → ⚙️ GitHub Pages vía Actions |
-| Video explicativo | archivo final fuera del repo; publicado como release `video-v1.0.0` (MP4 + SRT) y reproductor en `videos/` → https://inematds.github.io/clone-viral-hypit/videos/ | ⚙️ `python3 scripts/publica.py` |
+| Guía (PT/EN/ES) | `guia/index.html`, `guia/en/`, `guia/es/` → https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/guia/es/ | 🧠 (sesión ARCKHÉ AI) → ⚙️ GitHub Pages vía Actions |
+| Video explicativo | archivo final fuera del repo; publicado como release `video-v1.0.0` (MP4 + SRT) y reproductor en `videos/` → https://linnoff88-dev.github.io/arckhe-clone-viral-hypit/videos/ | ⚙️ `python3 scripts/publica.py` |
 
 ## Estructura del kit
 
