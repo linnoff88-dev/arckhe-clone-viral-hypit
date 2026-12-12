@@ -106,7 +106,7 @@ def main():
             print('upload', f.name, flush=True)
             sh('gh', 'release', 'upload', TAG, str(f), '--repo', GH, '--clobber')
     page = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(TITLE)} · ARCKHê AI</title><meta name="description" content="{html.escape(LEAD)}">
+<title>{html.escape(TITLE)} · ARCKHÉ AI</title><meta name="description" content="{html.escape(LEAD)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>:root{{color-scheme:dark;--bg:#0a0a14;--card:#15151c;--line:#2a2a35;--tx:#ededf2;--mut:#a3a3b2;--am:#FACC15}}*{{box-sizing:border-box}}
 body{{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Inter,system-ui,sans-serif}}main{{max-width:1100px;margin:auto;padding:32px 16px}}
@@ -115,7 +115,7 @@ a{{color:var(--am)}}h1{{font:800 clamp(1.9rem,5vw,3rem)/1.12 Sora,sans-serif;mar
 video{{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px}}.vert video{{aspect-ratio:9/16;max-width:420px;display:block;margin:auto}}
 summary{{cursor:pointer;color:var(--am);margin-top:8px}}button{{display:block;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;text-align:left;cursor:pointer;width:100%;font:inherit}}
 .kit li{{margin:.35em 0}}.etica{{border-left:4px solid #F0918A}}:focus-visible{{outline:3px solid var(--am);outline-offset:3px}}footer{{color:var(--mut);font-size:15px;margin-top:40px}}</style></head>
-<body><main><nav><a href="https://ARCKHê AI">ARCKHê AI</a> · <a href="../guia/">Guia</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
+<body><main><nav><a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · <a href="../guia/">Guia</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
 <h1>{H1}</h1><p class="lead">{html.escape(LEAD)}</p>
 {cards[0]}
 <section class="card"><h2>O kit em português</h2><ul class="kit">
@@ -127,7 +127,7 @@ summary{{cursor:pointer;color:var(--am);margin-top:8px}}button{{display:block;ba
 <p>Passo a passo no <a href="../guia/">guia</a>.</p></section>
 <section class="card etica"><h2>A regra</h2><p>Use só o seu rosto, ou um rosto com permissão. Use só clipes seus, ou com direito de refazer.</p></section>
 {''.join(cards[1:])}
-<footer>Conteúdo aberto e gratuito do <a href="https://ARCKHê AI">ARCKHê AI</a>. O Hypit é de seus autores: <a href="https://github.com/hypit-ai/hypit">github.com/hypit-ai/hypit</a>.</footer></main>
+<footer>Conteúdo aberto e gratuito do <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>. O Hypit é de seus autores: <a href="https://github.com/hypit-ai/hypit">github.com/hypit-ai/hypit</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}}));</script></body></html>
 '''
     (folder / 'index.html').write_text(page)
